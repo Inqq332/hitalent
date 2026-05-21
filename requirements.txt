@@ -1,3 +1,9 @@
 django
 djangorestframework
 django-filter
+psycopg2-binary
+python-dotenv
+drf-spectacular
+pytest-django
+pytest
+requests
